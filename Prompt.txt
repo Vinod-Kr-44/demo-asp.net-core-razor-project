@@ -1,0 +1,21 @@
+A comprehensive feature-wise list of the EduTrack school application, organized from basic to advanced.
+
+1- I have an empty project folder named EduTrack. Please set up a .NET Core project using Razor Views (not Razor Pages) inside this folder based on the          following requirements:
+2- Set up the basic project structure with all the required dependencies, configuration files, and folders.
+3- Ensure the project is fully configured and ready for development.
+4- Use modern development tooling and best practices.
+5- Use professional and advanced CSS plugins/frameworks for styling.
+6- Use SQL Server as the database and follow a stored-procedure–only approach for all database operations.
+Configure the provided connection string:
+"DefaultConnection": "Server=VinodKPal\\SQLEXPRESS;Database=EduTrackDB;User Id=sa;Password=1234;TrustServerCertificate=True;"
+7- Implement essential security features, including JWT-based authentication.
+
+
+1- Fix the header and footer position so they remain static and do not scroll when the page content increases.
+2- Ensure all pages are fully responsive across all devices.
+3- Always implement tailwind css entire application keep in mind.
+4- Use a toast notification system for all response messages.
+5- Implement role-based access control for menus.
+6- Place the navigation bar inside the header section.
+7- Implement a theme-switching feature for the entire application and store the admin selected theme in the database, only admin can change theme.
+8- login page has been redesigned with the login section on the left and school-related images on the right.

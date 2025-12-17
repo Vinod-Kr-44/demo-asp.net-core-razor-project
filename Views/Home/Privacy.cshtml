@@ -1,0 +1,140 @@
+@{
+    ViewData["Title"] = "Privacy Policy";
+}
+
+<div class="min-h-screen bg-gray-50 py-12">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Header -->
+        <div class="text-center mb-12">
+            <div class="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-r from-primary-500 to-indigo-500 rounded-2xl mb-6 shadow-lg">
+                <i class="bi bi-shield-check text-4xl text-white"></i>
+            </div>
+            <h1 class="text-4xl font-extrabold text-gray-900 mb-4">Privacy Policy</h1>
+            <p class="text-lg text-gray-500 max-w-2xl mx-auto">
+                Your privacy is important to us. This privacy policy explains how EduTrack collects, uses, and protects your personal information.
+            </p>
+        </div>
+
+        <!-- Content Card -->
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden">
+            <div class="p-8 lg:p-12">
+                <!-- Information We Collect -->
+                <div class="mb-10">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-primary-100 rounded-xl flex items-center justify-center mr-4">
+                            <i class="bi bi-collection text-primary-600 text-lg"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-gray-900">Information We Collect</h2>
+                    </div>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        We collect information you provide directly to us, such as when you create an account, enroll in courses, or contact us for support. This may include:
+                    </p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="bi bi-check-circle-fill text-emerald-500 mr-3"></i>
+                            Name and email address
+                        </li>
+                        <li class="flex items-center">
+                            <i class="bi bi-check-circle-fill text-emerald-500 mr-3"></i>
+                            Educational information and preferences
+                        </li>
+                        <li class="flex items-center">
+                            <i class="bi bi-check-circle-fill text-emerald-500 mr-3"></i>
+                            Course progress and performance data
+                        </li>
+                        <li class="flex items-center">
+                            <i class="bi bi-check-circle-fill text-emerald-500 mr-3"></i>
+                            Communication preferences
+                        </li>
+                    </ul>
+                </div>
+
+                <hr class="border-gray-200 my-8">
+
+                <!-- How We Use Your Information -->
+                <div class="mb-10">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-emerald-100 rounded-xl flex items-center justify-center mr-4">
+                            <i class="bi bi-gear text-emerald-600 text-lg"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-gray-900">How We Use Your Information</h2>
+                    </div>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        We use the information we collect to:
+                    </p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="bi bi-arrow-right-circle-fill text-primary-500 mr-3"></i>
+                            Provide, maintain, and improve our services
+                        </li>
+                        <li class="flex items-center">
+                            <i class="bi bi-arrow-right-circle-fill text-primary-500 mr-3"></i>
+                            Track your educational progress and provide personalized recommendations
+                        </li>
+                        <li class="flex items-center">
+                            <i class="bi bi-arrow-right-circle-fill text-primary-500 mr-3"></i>
+                            Send you technical notices and support messages
+                        </li>
+                        <li class="flex items-center">
+                            <i class="bi bi-arrow-right-circle-fill text-primary-500 mr-3"></i>
+                            Respond to your comments and questions
+                        </li>
+                    </ul>
+                </div>
+
+                <hr class="border-gray-200 my-8">
+
+                <!-- Data Security -->
+                <div class="mb-10">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-amber-100 rounded-xl flex items-center justify-center mr-4">
+                            <i class="bi bi-lock text-amber-600 text-lg"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-gray-900">Data Security</h2>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction. Your data is encrypted using industry-standard protocols and stored securely on protected servers.
+                    </p>
+                </div>
+
+                <hr class="border-gray-200 my-8">
+
+                <!-- Contact Us -->
+                <div class="mb-10">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-rose-100 rounded-xl flex items-center justify-center mr-4">
+                            <i class="bi bi-envelope text-rose-600 text-lg"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-gray-900">Contact Us</h2>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        If you have any questions about this Privacy Policy, please contact us at
+                        <a href="mailto:privacy@edutrack.com" class="text-primary-600 hover:text-primary-700 font-medium transition-colors">
+                            privacy@edutrack.com
+                        </a>
+                    </p>
+                </div>
+
+                <!-- Last Updated Banner -->
+                <div class="bg-gradient-to-r from-primary-50 to-indigo-50 rounded-xl p-5 flex items-center">
+                    <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center mr-4 shadow-sm">
+                        <i class="bi bi-info-circle text-primary-600"></i>
+                    </div>
+                    <div>
+                        <span class="font-semibold text-gray-900">Last Updated:</span>
+                        <span class="text-gray-600 ml-2">@DateTime.Now.ToString("MMMM dd, yyyy")</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Back to Home -->
+        <div class="text-center mt-8">
+            <a asp-controller="Home" asp-action="Index"
+               class="inline-flex items-center text-primary-600 hover:text-primary-700 font-medium transition-colors">
+                <i class="bi bi-arrow-left mr-2"></i>
+                Back to Home
+            </a>
+        </div>
+    </div>
+</div>
